@@ -1,0 +1,7 @@
+{
+  "name": "alumni-api-tests",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Black-box HTTP tests for the Spring Boot alumni backend (no dependencies, Node 18+)",
+  "scripts": { "test": "node --test --test-concurrency=1 alumni.test.js" }
+}
